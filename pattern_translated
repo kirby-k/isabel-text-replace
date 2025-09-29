@@ -18,11 +18,11 @@ k2
 
 R5: k2, sl wyif, |Knit \|, k3, [k4, |Knit /|, sl wyif, |Knit \|, k3] 2x, k4, |Knit /|, sl wyif, k2
 
-R6: k2, ptbl, yo, p3, ICDD (WS), [p3, yo, ptbl, yo, p3, |S, P2TOG, Over|] 2x, p3, yo, ptbl, k2
+R6: k2, ptbl, yo, p3, |S, P2TOG, Over|, [p3, yo, ptbl, yo, p3, |S, P2TOG, Over|] 2x, p3, yo, ptbl, k2
 
 R7: k2, k1, |Knit /|, yo, k2, [|K2TOG, S, Over|, k2, yo, |Knit \|, k1, |Knit /|, yo, k2] 2x, |K2TOG, S, Over|, k2, yo, |Knit \|, k1, k2
 
-R8: k2, p2, |Purl \|, yo, p1, ICDD (WS), [p1, yo, |Purl /|, p3, |Purl \|, yo, p1, |S, P2TOG, Over|] 2x, p1, yo, YO tw
+R8: k2, p2, |Purl \|, yo, p1, |S, P2TOG, Over|, [p1, yo, |Purl /|, p3, |Purl \|, yo, p1, |S, P2TOG, Over|] 2x, p1, yo, YO tw
 
 Rp, p2, k2
 
@@ -32,7 +32,7 @@ R10: k2, p4, |Purl \|, sl wyib, [|Purl /|, p7, |Purl \|, sl wyib] 2x, |Purl /|, 
 
 Repeat R1 - 10 3x. Work R1-9 once with a Final R10 with Extra 4 st Decrease (straightens the wave of the upper edge):
 
-Final R10 (= to Chart R20): k2, p4, |Purl \|, sl wyib, [|Purl /|, p2, ICDD (WS), p2, |Purl \|, sl wyib,
+Final R10 (= to Chart R20): k2, p4, |Purl \|, sl wyib, [|Purl /|, p2, |S, P2TOG, Over|, p2, |Purl \|, sl wyib,
 
 M] 2x, |Purl /|, p4, k2 (31 sts).
 

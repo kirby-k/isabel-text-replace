@@ -18,6 +18,7 @@ replace_str = {
     'p2tog,': '|SS P2TOG|,',
     'ICDD,': '|K2TOG, S, Over|,',
     'ICDD(WS),': '|S, P2TOG, Over|,',
+    'ICDD (WS),': '|S, P2TOG, Over|,',
 	'ICDD(WS)]': '|S, P2TOG, Over|]',
 }
 
