@@ -1,43 +1,180 @@
-R0 (WS): Longtail CO 35. If desired, place M during CO as: CO 2, CO 6, [CO 10] 2x, CO 5, CO 2
+20 st x 20 R Scales (with Transitional Decrease to 18 st Scales on R40). = Chart 1 st№ RS 3/10/20/11/3::WS 3/11/20/10/3
 
-~ purl side of Longtail CO will be facing you for R1.
+R1 (RS): k3, ktbl, yo, k8, [|K2TOG, S, Over|, k8, yo, ktbl, yo, k8] 19x, |K2TOG, S, Over|, k8, yo, ktbl, k3 (407 sts)
+R2 (WS): k3, p1, |Knit \|p, yo, p7, |S, P2TOG, Over|, [p7, yo, |Knit /|p, p1, |Knit \|p, yo, p7, |S, P2TOG, Over|] 19x, p7, yo, |Knit /|p, p1, k3
+R3: k3, k2, |Knit /|, yo, k6, [|K2TOG, S, Over|, k6, yo, |Knit \|, k3, |Knit /|, yo, k6] 19x, |K2TOG, S, Over|, k6, yo, |Knit \|, k2, k3
+R4: k3, p3, |Knit \|p, yo, p5, |S, P2TOG, Over|, [p5, yo, |Knit /|p, p5, |Knit \|P, yo, p5, |S, P2TOG, Over|] 19x, p5, yo, |Knit /|p, p3, k3
+R5: k3, k4, |Knit /|, yo, k4, [|K2TOG, S, Over|, k4, yo, |Knit \|, k7, |Knit /|, yo, k4] 19x, |K2TOG, S, Over|, k4, yo, |Knit \|, k4, k3
+R6: k3, p5, |Knit \|p, yo, p3, |S, P2TOG, Over|, [p3, yo, |Knit /|p, p9, |Knit \|p, yo, p3, |S, P2TOG, Over|] 19x, p3, yo, |Knit /|p, p5, k3
+R7: k3, k6, |Knit /|, yo, k2, [|K2TOG, S, Over|, k2, yo, |Knit \|, k11, |Knit /|, yo, k2] 19x, |K2TOG, S, Over|, k2, yo, |Knit \|, k6, k3
+R8: k3, p7, |Knit \|p, yo, p1, |S, P2TOG, Over|, [p1, yo, |Knit /|p, p13, |Knit \|p, yo, p1, |S, P2TOG, Over|] 19x, p1, yo, |Knit /|p, p7, k3
+R9: k3, k8, |Knit /|, yo, [|K2TOG, S, Over|, yo, |Knit \|, k15, |Knit /|, yo] 19x, |K2TOG, S, Over|, yo, |Knit \|, k8, k3
+R10: k3, p9, |Knit \|p, sl wyib, [|Knit /|p, p17, |Knit \|p, sl wyib] 19x, |Knit /|p, p9, k3
+R11: k3, SSK, k8, yo, [ktbl, yo, k8, |K2TOG, S, Over|, k8, yo] 19x, ktbl, yo, k8, K2TOG, k3
+R12: k3, ssP2TOG, p7, yo, |Knit /|p, p1, [|Knit \|P, yo, p7, |S, P2TOG, Over|, p7, yo, |Knit /|p, p1] 19x, |Knit \|p, yo, p7, |SS P2TOG|, k3
+R13: k3, SSK, k6, yo, |Knit \|, k1, [k2, |Knit /|, yo, k6, |K2TOG, S, Over|, k6, yo, |Knit \|, k1] 19x, k2, |Knit /|, yo, k6, K2TOG, k3
+R14: k3, ssP2TOG, p5, yo, |Knit /|p, p3, [p2, |Knit \|p, yo, p5, |S, P2TOG, Over|, p5, yo, |Knit /|p, p3] 19x, p2, |Knit \|p, yo, p5, |SS P2TOG|, k3
+R15: k3, SSK, k4, yo, |Knit \|, k3, [k4, |Knit /|, yo, k4, |K2TOG, S, Over|, k4, yo, |Knit \|, k3] 19x, k4, |Knit /|, yo, k4, K2TOG, k3
+R16: k3, ssP2TOG, p3, yo, |Knit /|p, p5, [p4, |Knit \|p, yo, p3, |S, P2TOG, Over|, p3, yo, |Knit /|p, p5] 19x, p4, |Knit \|p, yo, p3, |SS P2TOG|, k3
+R17: k3, SSK, k2, yo, |Knit \|, k5, [k6, |Knit /|, yo, k2, |K2TOG, S, Over|, k2, yo, |Knit \|, k5] 19x, k6, |Knit /|, yo, k2, K2TOG, k3
+R18: k3, ssP2TOG, p1, yo, |Knit /|p, p7, [p6, |Knit \|p, yo, p1, |S, P2TOG, Over|, p1, yo, |Knit /|p, p7] 19x, p6, |Knit \|p, yo, p1, |SS P2TOG|, k3
+R19: k3, SSK, yo, |Knit \|, k7, [k8, |Knit /|, yo, |K2TOG, S, Over|, yo, |Knit \|, k7] 19x, k8, |Knit /|, yo, K2TOG, k3
+R20: k3, sl wyib, |Knit /|p, p9, [p8, |Knit \|p, sl wyib, |Knit /|p, p9] 19x, p8, |Knit \|P, sl wyib, k3
+R21–39 as R1–19 above
 
-R1 (RS): k2, SSK, k3, yo, [ktbl, yo, k3, |K2TOG, S, Over|, k3, yo] 2x, ktbl, yo, k3, K2TOG, k2
+Transitional Row (Decreases 40 sts to 367 sts)
+R40: k3, sl wyib, |Knit /|p, p7, |S, P2TOG, Over|, [p7, |Knit \|p, sl wyib, |Knit /|p, p7, |S, P2TOG, Over|] 19x, p7, |Knit \|p, sl wyib, k3
 
-R2: k2, P2TOG, p2, yo, |Purl /|, p1, [|Purl \|, yo, p2, |S, P2TOG, Over|, p2, yo, |Purl /|, p1] 2x, |Purl \|, yo, p2,
+18 st x 18 R Scales (with Transitional Decrease to 16 st Scales on R67). = Chart 2 st№ RS 3/9/18/10/3::WS 3/10/18/9/3
 
-|SS P2TOG|, k2
+● Denotes Partial Repeat Division.
 
-R3: k2, SSK, k1, yo, |Knit \|, k1, [k2, |Knit /|, yo, k1, |K2TOG, S, Over|, k1, yo, |Knit \|, k1] 2x, k2, |Knit /|, yo, k1, K2TOG, 
+R41: k3, ktbl, yo, k7, [|K2TOG, S, Over|, k7, yo, ktbl, yo, k7] 19x, |K2TOG, S, Over|, k7, yo, ktbl, k3 (367 sts)
+R42: k3, p1, |Knit \|p, yo, p6, |S, P2TOG, Over|, [p6, yo, |Knit /|p, p1, |Knit \|p, yo, p6, |S, P2TOG, Over|] 19x, p6, yo, |Knit /|p, p1, k3
+R43: k3, k2, |Knit /|, yo, k5, [|K2TOG, S, Over|, k5, yo, |Knit \|, k3, |Knit /|, yo, k5] 19x, |K2TOG, S, Over|, k5, yo, |Knit \|, k2, k3
+R44: k3, p3, |Knit \|p, yo, p4, |S, P2TOG, Over|, [p4, yo, |Knit /|p, p5, |Knit \|p, yo, p4, |S, P2TOG, Over|] 19x, p4, yo, |Knit /|p, p3, k3
+R45: k3, k4, |Knit /|, yo, k3, [|K2TOG, S, Over|, k3, yo, |Knit \|, k7, |Knit /|, yo, k3] 19x, |K2TOG, S, Over|, k3, yo, |Knit \|, k4, k3
+R46: k3, p5, |Knit \|p, yo, p2, |S, P2TOG, Over|, [p2, yo, |Knit /|p, p9, |Knit \|p, yo, p2, |S, P2TOG, Over|] 19x, p2, yo, |Knit /|p, p5, k3
+R47: k3. k6, |Knit /|, yo, k1, [|K2TOG, S, Over|, k1, yo, |Knit \|, k11, |Knit /|, yo, k1] 19x, |K2TOG, S, Over|, k1, yo, |Knit \|, k6, k3
+R48: k3, p7, |Knit \|p, yo, |S, P2TOG, Over|, [yo, |Knit /|p, p13, |Knit \|p, yo, |S, P2TOG, Over|] 19x, yo, |Knit /|p, p7, k3
+●
+R49: k3, k8, |Knit /|, [sl wyif, |Knit \|, k15, |Knit /|] 19x, sl wyif, |Knit \|, k8, k3
+R50: k3, ssP2TOG, p7, yo, ptbl, [yo, p7, |S, P2TOG, Over|, p7, yo, ptbl] 19x, yo, p7, |SS P2TOG|, k3
+R51: k3, SSK, k6, yo, |Knit \|, [k1, |Knit /|, yo, k6, |K2TOG, S, Over|, k6, yo, |Knit \|] 19x, k1, |Knit /|, yo, k6, K2TOG, k3
+R52: k3, ssP2TOG, p5, yo, |Knit /|p, p2, [p1, |Knit \|p, yo, p5, |S, P2TOG, Over|, p5, yo, |Knit /|p, p2] 19x, p1, |Knit \|p, yo, p5, |SS P2TOG|, k3
+R53: k3, SSK, k4, yo, |Knit \|, k2, [k3, |Knit /|, yo, k4, |K2TOG, S, Over|, k4, yo, |Knit \|, k2] 19x, k3, |Knit /|, yo, k4, K2TOG, k3
+R54: k3, ssP2TOG, p3, yo, |Knit /|p, p4, [p3, |Knit \|p, yo, p3, |S, P2TOG, Over|, p3, yo, |Knit /|p, p4] 19x, p3, |Knit \|p, yo, p3, |SS P2TOG|, k3
+R55: k3, SSK, k2, yo, |Knit \|, k4, [k5, |Knit /|, yo, k2, |K2TOG, S, Over|, k2, yo, |Knit \|, k4] 19x, k5, |Knit /|, yo, k2, K2TOG, k3
+R56: k3, ssP2TOG, p1, yo, |Knit /|p, p6, [p5, |Purl \|, yo, p1, |S, P2TOG, Over|, p1, yo, |Knit /|p, p6] 19x, p5, |Knit \|p, yo, p1, |SS P2TOG|, k3
+R57: k3, SSK, yo, |Knit \|, k6, [k7, |Knit /|, yo, |K2TOG, S, Over|, yo, |Knit \|, k6] 19x, k7, |Knit /|, yo, K2TOG, k3
+R58: k3, sl wyib, |Knit /|p, p8, [p7, |Knit \|p, sl wyib, |Knit /|p, p8] 19x, p7, |Knit \|p, sl wyib, k3
+R59–66 as R41–48 above.
 
-k2
+Transitional Row (Decreases 40 sts to 327 sts)
+R67: k3, SSK, k6, |Knit /|, [sl wyif, |Knit \|, k6, |K2TOG, S, Over|, k6, |Knit /|] 19x, sl wyif, |Knit \|, k6, K2TOG, k3
 
-R4: k2, P2TOG, yo, |Purl /|, p3, [p2, |Purl \|, yo, |S, P2TOG, Over|, yo, |Purl /|, p3] 2x, p2, |Purl \|, yo, |SS P2TOG|,
+16 st x 16 R Scales (with Transitional Decrease to 14 st Scales on R91). = Chart 3 st№ RS 3/8/16/9/3::WS 3/9/16/8/3
 
-k2
+R68: k3, P2TOG, p6, yo, ptbl, [yo, p6, |S, P2TOG, Over|, p6, yo, ptbl] 19x, yo, p6, |SS P2TOG|, k3 (327 sts)
+R69: k3, SSK, k5, yo, |Knit \|, [k1, |Knit /|, yo, k5, |K2TOG, S, Over|, k5, yo, |Knit \|] 19x, k1, |Knit /|, yo, k5, K2TOG, k3
+R70: k3, ssP2TOG, p4, yo, |Knit /|p, p2, [p1, |Knit \|p, yo, p4, |S, P2TOG, Over|, p4, yo, |Knit /|p, p2] 19x, p1, |Knit \|p, yo, p4, |SS P2TOG|, k3
+R71: k3, SSK, k3, yo, |Knit \|, k2, [k3, |Knit /|, yo, k3, |K2TOG, S, Over|, k3, yo, |Knit \|, k2, ] 19x, k3, |Knit /|, yo, k3, K2TOG, k3
+R72: k3, ssP2TOG, p2, yo, |Knit /|p, p4, [p3, |Knit \|p, yo, p2, |S, P2TOG, Over|, p2, yo, |Knit /|p, p4] 19x, p3, |Knit \|p, yo, p2, |SS P2TOG|, k3
+R73: k3, SSK, k1, yo, |Knit \|, k4, [k5, |Knit /|, yo, k1, |K2TOG, S, Over|, k1, yo, |Knit \|, k4] 19x, k5, |Knit /|, yo, k1, K2TOG, k3
+R74: k3, ssP2TOG, yo, |Knit /|p, p6, [p5, |Knit \|p, yo, |S, P2TOG, Over|, yo, |Knit /|p, p6] 19x, p5, |Knit \|p, yo, |SS P2TOG|, k3
+●
+R75: k3, sl wyif, |Knit \|, k6, [k7, |Knit /|, sl wyif, |Knit \|, k6] 19x, k7, |Knit /|, sl wyif, k3
+R76: k3, ptbl, yo, p6, |S, P2TOG, Over|, [p6, yo, ptbl, yo, p6, |S, P2TOG, Over|] 19x, p6, yo, ptbl, k3
+R77: k3, k1, |Knit /|, yo, k5, [|K2TOG, S, Over|, k5, yo, |Knit \|, k1, |Knit /|, yo, k5] 19x, |K2TOG, S, Over|, k5, yo, |Knit \|, k1, k3
+R78: k3, p2, |Knit \|p, yo, p4, |S, P2TOG, Over|, [p4, yo, |Knit /|P, p3, |Knit \|p, yo, p4, |S, P2TOG, Over|] 19x, p4, yo, |Knit /|p, p2, k3
+R79: k3, k3, |Knit /|, yo, k3, [|K2TOG, S, Over|, k3, yo, |Knit \|, k5, |Knit /|, yo, k3] 19x, |K2TOG, S, Over|, k3, yo, |Knit \|, k3, k3
+R80: k3, p4, |Knit \|p, yo, p2, |S, P2TOG, Over|, [p2, yo, |Knit /|p, p7, |Knit \|p, yo, p2, |S, P2TOG, Over|] 19x, p2, yo, |Knit /|p, p4, k3
+R81: k3, k5, |Knit /|, yo, k1, [|K2TOG, S, Over|, k1, yo, |Knit \|, k9, |Knit /|, yo, k1] 19x, |K2TOG, S, Over|, k1, yo, |Knit \|, k5, k3
+R82: k3, p6, |Knit \|p, yo, |S, P2TOG, Over|, [yo, |Knit /|p, p11,|Knit \|p1, yo, |S, P2TOG, Over|] 19x, yo, |Knit /|p, p6, k3
+R83: k3, k7, |Knit /|, [sl wyif, |Knit \|, k13, |Knit /|] 19x, sl wyif, |Knit \|, k7, k3
+R84–90 as R68 –74 above.
 
-R5: k2, sl wyif, |Knit \|, k3, [k4, |Knit /|, sl wyif, |Knit \|, k3] 2x, k4, |Knit /|, sl wyif, k2
+Transitional Row (Decreases 40 sts to 287 sts)
+R91: k3, sl wyif, |Knit \|, k5, [|K2TOG, S, Over|, k5, |Knit /|, sl wyif, |Knit \|, k5] 19x, |K2TOG, S, Over|, k5, |Knit /|, sl wyif, k3
 
-R6: k2, ptbl, yo, p3, |S, P2TOG, Over|, [p3, yo, ptbl, yo, p3, |S, P2TOG, Over|] 2x, p3, yo, ptbl, k2
+14 st x 14 R Scales (with Transitional Decrease to 12 st Scales on R112). = Chart 4 st№ RS 3/7/14/8/3::WS 3/8/14/7/3
 
-R7: k2, k1, |Knit /|, yo, k2, [|K2TOG, S, Over|, k2, yo, |Knit \|, k1, |Knit /|, yo, k2] 2x, |K2TOG, S, Over|, k2, yo, |Knit \|, k1, k2
+R92: k3, ptbl, yo, p5, |S, P2TOG, Over|, [p5, yo, ptbl, yo, p5, |S, P2TOG, Over|] 19x, p5, yo, ptbl, k3
+R93: k3, k1, |Knit /|, yo, k4, [|K2TOG, S, Over|, k4, yo, |Knit \|, k1, |Knit /|, yo, k4] 19x, |K2TOG, S, Over|, k4, yo, |Knit \|, k1, k3
+R94: k3, p2, |Knit \|p, yo, p3, |S, P2TOG, Over|, [p3, yo, |Knit /|p, p3, |Knit \|p, yo, p3, |S, P2TOG, Over|] 19x, p3, yo, |Knit /|p, p2, k3
+R95: k3, k3, |Knit /|, yo, k2, [|K2TOG, S, Over|, k2, yo, |Knit \|, k5, |Knit /|, yo, k2] 19x, |K2TOG, S, Over|, k2, yo, |Knit \|, k3, k3
+R96: k3, p4, |Knit \|p, yo, p1, |S, P2TOG, Over|, [p1, yo, |Knit /|p, p7, |Knit \|p, yo, p1, |S, P2TOG, Over|] 19x, p1, yo, |Knit /|p, p4, k3
+R97: k3, k5, |Knit /|, yo, [|K2TOG, S, Over|, yo, |Knit \|, k9, |Knit /|, yo] 19x, |K2TOG, S, Over|, yo, |Knit \|, k5, k3
+●
+R98: k3, p6, |Knit \|p, sl wyib, [|Knit /|p, p11, |Knit \|p, sl wyib] 19x, |Knit /|p, p6, k3
+R99: k3, SSK, k5, yo, [ktbl, yo, k5, |K2TOG, S, Over|, k5, yo] 19x, ktbl, yo, k5, K2TOG, k3
+R100: k3, ssP2TOG, p4, yo, |Knit /|p, [p1, |Knit \|p, yo, p4, |S, P2TOG, Over|, p4, yo, |Knit /|p] 19x, p1, |Knit \|p, yo, p4, |SS P2TOG|, k3
+R101: k3, SSK, k3, yo, |Knit \|, k1, [k2, |Knit /|, yo, k3, |K2TOG, S, Over|, k3, yo, |Knit \|, k1] 19x, k2, |Knit /|, yo, k3, K2TOG, k3
+R102: k3, ssP2TOG, p2, yo, |Knit /|p, p3, [p2, |Knit \|p, yo, p2, |S, P2TOG, Over|, p2, yo, |Knit /|p, p3] 19x, p2, |Knit \|p, yo, p2, |SS P2TOG|, k3
+R103: k3, SSK, k1, yo, |Knit \|, k3, [k4, |Knit /|, yo, k1, |K2TOG, S, Over|, k1, yo, |Knit \|, k3] 19x, k4, |Knit /|, yo, k1, K2TOG, k3
+R104: k3, ssP2TOG, yo, |Knit /|p, p5, [p4, |Knit \|p, yo, |S, P2TOG, Over|, yo, |Knit /|p, p5] 19x, p4, |Knit \|p, yo, |SS P2TOG|, k3
+R105: k3, sl wyif, |Knit \|, k5, [k6, |Knit /|, sl wyif, |Knit \|, k5] 19x, k6, |Knit /|, sl wyif, k3
+R106–111 as R92 –97 above.
 
-R8: k2, p2, |Purl \|, yo, p1, |S, P2TOG, Over|, [p1, yo, |Purl /|, p3, |Purl \|, yo, p1, |S, P2TOG, Over|] 2x, p1, yo, YO tw
+Transitional Row (Decreases 40 sts to 247 sts)
+R112: k3, ssP2TOG, p4, |Knit \|p, sl wyib, [|Knit /|p, p4, |S, P2TOG, Over|, p4, |Knit \|p, sl wyib] 19x, |Knit /|p, p4, |SS P2TOG|, k3 
 
-Rp, p2, k2
+12 st x 12 R Scales (with Transitional Decrease to 10 st Scales on R130). = Chart 5 st№ RS 3/6/12/7/3::WS 3/7/12/6/3
 
-R9: k2, k3, |Knit /|, yo, [|K2TOG, S, Over|, yo, |Knit \|, k5, |Knit /|, yo] 2x, |K2TOG, S, Over|, yo, |Knit \|, k3, k2
+R113: k3, SSK, k4, yo, [ktbl, yo, k4, |K2TOG, S, Over|, k4, yo] 19x, ktbl, yo, k4, K2TOG, k3
+R114: k3, ssP2TOG, p3, yo, |Knit /|p, p1, [|Knit \|p, yo, p3, |S, P2TOG, Over|, p3, yo, |Knit /|p, p1] 19x, |Knit \|p, yo, p3, |SS P2TOG|, k3
+R115: k3, SSK, k2, yo, |Knit \|, k1, [k2, |Knit /|, yo, k2, |K2TOG, S, Over|, k2, yo, |Knit \|, k1] 19x, k2, |Knit /|, yo, k2, K2TOG, k3
+R116: k3, ssP2TOG, p1, yo, |Knit /|p, p3, [p2, |Knit \|p, yo, p1, |S, P2TOG, Over|, p1, yo, |Knit /|p, p3] 19x, p2, |Knit \|p, yo, p1, |SS P2TOG|, k3
+R117: k3, SSK, yo, |Knit \|, k3, [k4, |Knit /|, yo, |K2TOG, S, Over|, yo, |Knit \|, k3] 19x, k4, |Knit /|, yo, K2TOG, k3
+●
+R118: k3, sl wyib, |Knit /|p, p5, [p4, |Knit \|p, sl wyib, |Knit /|p, p5] 19x, p4, |Knit \|p, sl wyib, k3
+R119: k3, ktbl, yo, k4, [|K2TOG, S, Over|, k4, yo, ktbl, yo, k4] 19x, |K2TOG, S, Over|, k4, yo, ktbl, k3
+R120: k3, p1, |Knit \|p, yo, p3, |S, P2TOG, Over|, [p3, yo, |Knit /|p, p1, |Knit \|p, yo, p3, |S, P2TOG, Over|] 19x, p3, yo, |Knit /|p, p1, k3
+R121: k3, k2, |Knit /|, yo, k2, [|K2TOG, S, Over|, k2, yo, |Knit \|, k3, |Knit /|, yo, k2] 19x, |K2TOG, S, Over|, k2, yo, |Knit \|, k2, k3
+R122: k3, p3, |Knit \|p, yo, p1, |S, P2TOG, Over|, [p1, yo, |Knit /|p, p5, |Knit \|p, yo, p1, |S, P2TOG, Over|] 19x, p1, yo, |Knit /|p, p3, k3
+R123: k3, k4, |Knit /|, yo, [|K2TOG, S, Over|, yo, |Knit \|, k7, |Knit /|, yo] 19x, |K2TOG, S, Over|, yo, |Knit \|, k4, k3
+R124: k3, p5, |Knit \|p, sl wyib, [|Knit /|p, p9, |Knit \|p, sl wyib] 19x, |Knit /|p, p5, k3
+R125–129 as R113 –117 above.
 
-R10: k2, p4, |Purl \|, sl wyib, [|Purl /|, p7, |Purl \|, sl wyib] 2x, |Purl /|, p4, k2
+Transitional Row (Decreases 40 sts to 227 sts)
+R130: k3, sl wyib, |Knit /|p, p3, |S, P2TOG, Over|, [p3, |Knit \|p, sl wyib, |Knit /|p, p3, |S, P2TOG, Over|] 19x, p3, |Knit \|p, sl wyib, k3
 
-Repeat R1 - 10 3x. Work R1-9 once with a Final R10 with Extra 4 st Decrease (straightens the wave of the upper edge):
+10 st x 10 R Scales (with Transitional Decrease to 8 st Scales on R145). = Chart 6 st№ RS 3/5/10/6/3::WS 3/6/10/5/3
 
-Final R10 (= to Chart R20): k2, p4, |Purl \|, sl wyib, [|Purl /|, p2, |S, P2TOG, Over|, p2, |Purl \|, sl wyib,
+R131: k3, ktbl, yo, k3, [|K2TOG, S, Over|, k3, yo, ktbl, yo, k3] 19x, |K2TOG, S, Over|, k3, yo, ktbl, k3
+R132: k3, p1, |Knit \|p, yo, p2, |S, P2TOG, Over|, [p2, yo, |Knit /|p, p1, |Knit \|p, yo, p2, |S, P2TOG, Over|] 19x, p2, yo, |Knit /|p, p1, k3
+R133: k3, k2, |Knit /|, yo, k1, [|K2TOG, S, Over|, k1, yo, |Knit \|, k3, |Knit /|, yo, k1] 19x, |K2TOG, S, Over|, k1, yo, |Knit \|, k2, k3
+R134: k3, p3, |Knit \|p, yo, |S, P2TOG, Over|, [yo, |Knit /|p, p5, |Knit \|p, yo, |S, P2TOG, Over|] 19x, yo, |Knit /|p, p3, k3
+●
+R135: k3, k4, |Knit /|, [sl wyif, |Knit \|, k7, |Knit /|] 19x, sl wyif, |Knit \|, k4, k3
+R136: k3, ssP2TOG, p3, yo, ptbl, [yo, p3, |S, P2TOG, Over|, p3, yo, ptbl] 19x, yo, p3, |SS P2TOG|, k3
+R137: k3, SSK, k2, yo, |Knit \|, [k1, |Knit /|, yo, k2, |K2TOG, S, Over|, k2, yo, |Knit \|] 19x, k1, |Knit /|, yo, k2, K2TOG, k3
+R138: k3, ssP2TOG, p1, yo, |Knit /|p, p2, [p1, |Knit \|p, yo, p1, |S, P2TOG, Over|, p1, yo, |Purl /|, p2] 19x, p1, |Knit \|p, yo, p1, |SS P2TOG|, k3
+R139: k3, SSK, yo, |Knit \|, k2, [k3, |Knit /|, yo, |K2TOG, S, Over|, yo, |Knit \|, k2] 19x, k3, |Knit /|, yo, K2TOG, k3
+R140: k3, sl wyib, |Knit /|p, p4, [p3, |Knit \|p, sl wyib, |Knit /|p, p4] 19x, p3, |Knit \|p, sl wyib, k3
+R141–144 as R131 –134 above.
 
-M] 2x, |Purl /|, p4, k2 (31 sts).
+Transitional Row (Decreases 40 sts to 187 sts)
+R145: k3, SSK, k2, |Knit /|, [sl wyif, |Knit \|, k2, |K2TOG, S, Over|, k2, |Knit /|] 19x, sl wyif, |Knit \|, k2, K2TOG, k3
 
-BO loosely knit wise and Wet Block firmly, with purl side up. Let dry and relax before measuring for Gauge.
+8 st x 8 R Scales (with Transitional Decrease to 6 st Scales on R157). = Chart 7 st№ RS 3/4/8/5/3::WS 3/5/8/4/3
 
-Full Swatch Measurements: 6” (15.25 cm) Wide by 6.5” (16.5 cm) Tall.
+R146: k3, ssP2TOG, p2, yo, ptbl, [yo, p2, |S, P2TOG, Over|, p2, yo, ptbl] 19x, yo, p2, |SS P2TOG|, k3
+R147: k3, SSK, k1, yo, |Knit \|, [k1, |Knit /|, yo, k1, |K2TOG, S, Over|, k1, yo, |Knit \|] 19x, k1, |Knit /|, yo, k1, K2TOG, k3
+R148: k3, ssP2TOG, yo, |Knit /|p, p2, [p1, |Knit \|p, yo, |S, P2TOG, Over|, yo, |Knit /|p, p2] 19x, p1, |Knit \|p, yo, |SS P2TOG|, k3
+●
+R149: k3, sl wyif, |Knit \|, k2, [k3, |Knit /|, sl wyif, |Knit \|, k2] 19x, k3, |Knit /|, sl wyif, k3
+R150: k3, ptbl, yo, p2, |S, P2TOG, Over|, [p2, yo, ptbl, yo, p2, |S, P2TOG, Over|] 19x, p2, yo, ptbl, k3
+R151: k3, k1, |Knit /|, yo, k1, [|K2TOG, S, Over|, k1, yo, |Knit \|, k1, |Knit /|, yo, k1] 19x, |K2TOG, S, Over|, k1, yo, |Knit \|, k1, k3
+R152: k3, p2, |Knit \|p, yo, |S, P2TOG, Over|, [yo, |Knit /|p, p3, |Knit \|p, yo, |S, P2TOG, Over|] 19x, yo, |Knit /|p, p2, k3
+R153: k3, k3, |Knit /|, [sl wyif, |Knit \|, k5, |Knit /|] 19x, sl wyif, |Knit \|, k3, k3
+R153–156 as R146 –148 above.
 
-Single Scale Measurements: 1.75” (4.5 cm) Wide by 1.5” (3.8 cm) Tall.
+Transitional Row (Decreases 40 sts to 147 sts)
+R157: k3, sl wyif, |Knit \|, k1, [|K2TOG, S, Over|, k1, |Knit /|, sl wyif, |Knit \|, k1] 19x, |K2TOG, S, Over|, k1, |Knit /|, sl wyif, k3
+
+6 st x 6 R Scales (with Transitional Decrease to 6 st Scales on R166). = Chart 8 st№ RS 3/3/6/4/3::WS 3/4/6/3/3
+
+R158: k3, ptbl, yo, p1, |S, P2TOG, Over|, [p1, yo, ptbl, yo, p1, |S, P2TOG, Over|] 19x, p1, yo, ptbl, k3
+R159: k3, k1, |Knit /|, yo, [|K2TOG, S, Over|, yo, |Knit \|, k1, |Knit /|, yo] 19x, |K2TOG, S, Over|, yo, |Knit \|, k1, k3
+●
+R160: k3, p2, |Knit \|p, sl wyib, [|Knit /|p, p3, |Knit \|p, sl wyib] 19x, |Knit /|p, p2, k3
+R161: k3,SSK, k1, yo, [ktbl, yo, k1, |K2TOG, S, Over|, k1, yo] 19x, ktbl, yo, k1, K2TOG, k3
+R162: k3, ssP2TOG, yo, |Knit /|p, p1, [|Knit \|p, yo, |S, P2TOG, Over|, yo, |Knit /|p, p1] 19x, |Knit \|p, yo, |SS P2TOG|, k3
+R163: k3, sl wyif, |Knit \|, k1, [k2, |Knit /|, sl wyif, |Knit \|, k1] 19x, k2, |Knit /|, sl wyif, k3
+R164–165 as R158 –159 above.
+
+Transitional Row (Decreases 40 sts to 107 sts)
+R166: k3, ssP2TOG, |Knit \|p, sl wyib, [|Knit /|p, |S, P2TOG, Over|, |Knit \|p, sl wyib] 19x, |Knit /|p, |SS P2TOG|, k3 
+
+4 st x 4 R Scales. Chart 9 st№ RS 3/2/4/3/3::WS 3/3/4/2/3
+
+R167: k3, SSK, yo, [ktbl, yo, |K2TOG, S, Over|, yo] 19x, ktbl, yo, K2TOG, k3
+R168: k3, sl wyib, |Knit /|p, p1, [|Knit \|p, sl wyib, |Knit /|p, p1] 19x, |Knit \|p, sl wyib, k3
+R169: k3, ktbl, yo, [|K2TOG, S, Over|, yo, ktbl, yo] 19x, |K2TOG, S, Over|, yo, ktbl, k3
+R170: k3, p1, |Knit \|p, sl wyib, [|Knit /|p, p1, |Knit \|p, sl wyib] 19x, |Knit /|p, p1, k3
+Work R167-170 once more (as sample), or to desired height.
+Work R171 & 172 = As R167 & 168 once.
+
+R173: k3, ktbl, k1, [k2, ktbl, k1] 19x, k2, ktbl, k3
+Jump to Finishing in Main Instructions on page 3.

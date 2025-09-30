@@ -1,22 +1,180 @@
-R0 (WS): Longtail CO 35. If desired, place M during CO as: CO 2, M, CO 6, M, [CO 10, M] 2x, CO 5, M, CO 2
-~ purl side of Longtail CO will be facing you for R1.
-R1 (RS): k2, M, k2tog, k3, yo, M, [ktbl, yo, k3, ICDD, k3, yo, M] 2x, ktbl, yo, k3, ssk, M, k2
-R2: k2, M, ssp2tog tbl, p2, yo, YO tw Rp, p1, M, [YO tw Lp, yo, p2, ICDD(WS), p2, yo, YO tw Rp, p1, M] 2x, YO tw Lp, yo, p2,
-p2tog, M, k2
-R3: k2, M, k2tog, k1, yo, YO tw L, k1, M, [k2, YO tw R, yo, k1, ICDD, k1, yo, YO tw L, k1, M] 2x, k2, YO tw R, yo, k1, ssk, M,
-k2
-R4: k2, M, ssp2tog tbl, yo, YO tw Rp, p3, M, [p2, YO tw Lp, yo, ICDD(WS), yo, YO tw Rp, p3, M] 2x, p2, YO tw Lp, yo, p2tog,
-M, k2
-R5: k2, M, sl wyif, YO tw L, k3, M, [k4, YO tw R, sl wyif, YO tw L, k3, M] 2x, k4, YO tw R, sl wyif, M, k2
-^R6: k2, M, ptbl, yo, p3, ICDD (WS), M, [p3, yo, ptbl, yo, p3, ICDD(WS), M] 2x, p3, yo, ptbl, M, k2
-^R7: k2, M, k1, YO tw R, yo, k2, M, [ICDD, k2, yo, YO tw L, k1, YO tw R, yo, k2, M] 2x, ICDD, k2, yo, YO tw L, k1, M, k2
-^R8: k2, M, p2, YO tw Lp, yo, p1, ICDD (WS), M, [p1, yo, YO tw Rp, p3, YO tw Lp, yo, p1, ICDD(WS), M] 2x, p1, yo, YO tw
-Rp, p2, M, k2
-^R9: k2, M, k3, YO tw R, yo, M, [ICDD, yo, YO tw L, k5, YO tw R, yo, M] 2x, ICDD, yo, YO tw L, k3, M, k2
-R10: k2, M, p4, YO tw Lp, sl wyib, M, [YO tw Rp, p7, YO tw Lp, sl wyib, M] 2x, YO tw Rp, p4, M, k2
-Repeat R1 - 10 3x. Work R1-9 once with a Final R10 with Extra 4 st Decrease (straightens the wave of the upper edge):
-Final R10 (= to Chart R20): k2, M, p4, YO tw Lp, sl wyib, remove M, [YO tw Rp, p2, ICDD (WS), p2, YO tw Lp, sl wyib,
-remove M] 2x, YO tw Rp, p4, remove M, k2 (31 sts).
-BO loosely knit wise and Wet Block firmly, with purl side up. Let dry and relax before measuring for Gauge.
-Full Swatch Measurements: 6” (15.25 cm) Wide by 6.5” (16.5 cm) Tall.
-Single Scale Measurements: 1.75” (4.5 cm) Wide by 1.5” (3.8 cm) Tall.
+20 st x 20 R Scales (with Transitional Decrease to 18 st Scales on R40). = Chart 1 st№ RS 3/10/20/11/3::WS 3/11/20/10/3
+
+^R1 (RS): k3, M, ktbl, yo, k8, M, [ICDD, k8, yo, ktbl, yo, k8, M] 19x, ICDD, k8, yo, ktbl, M, k3 (407 sts)
+^R2 (WS): k3, M, p1, YO tw Lp, yo, p7, ICDD(WS), M, [p7, yo, YO tw Rp, p1, YO tw Lp, yo, p7, ICDD(WS), M] 19x, p7, yo, YO tw Rp, p1, M, k3
+^R3: k3, M, k2, YO tw R, yo, k6, M, [ICDD, k6, yo, YO tw L, k3, YO tw R, yo, k6, M] 19x, ICDD, k6, yo, YO tw L, k2, M, k3
+^R4: k3, M, p3, YO tw Lp, yo, p5, ICDD(WS), M, [p5, yo, YO tw Rp, p5, YO tw LP, yo, p5, ICDD(WS), M] 19x, p5, yo, YO tw Rp, p3, M, k3
+^R5: k3, M, k4, YO tw R, yo, k4, M, [ICDD, k4, yo, YO tw L, k7, YO tw R, yo, k4, M] 19x, ICDD, k4, yo, YO tw L, k4, M, k3
+^R6: k3, M, p5, YO tw Lp, yo, p3, ICDD(WS), M, [p3, yo, YO tw Rp, p9, YO tw Lp, yo, p3, ICDD(WS), M] 19x, p3, yo, YO tw Rp, p5, M, k3
+^R7: k3, M, k6, YO tw R, yo, k2, M, [ICDD, k2, yo, YO tw L, k11, YO tw R, yo, k2, M] 19x, ICDD, k2, yo, YO tw L, k6, M, k3
+^R8: k3, M, p7, YO tw Lp, yo, p1, ICDD(WS), M, [p1, yo, YO tw Rp, p13, YO tw Lp, yo, p1, ICDD(WS), M] 19x, p1, yo, YO tw Rp, p7, M, k3
+^R9: k3, M, k8, YO tw R, yo, M, [ICDD, yo, YO tw L, k15, YO tw R, yo, M] 19x, ICDD, yo, YO tw L, k8, M, k3
+R10: k3, M, p9, YO tw Lp, sl wyib, M, [YO tw Rp, p17, YO tw Lp, sl wyib] 19x, YO tw Rp, p9, M, k3
+R11: k3, M, k2tog, k8, yo, M, [ktbl, yo, k8, ICDD, k8, yo, M] 19x, ktbl, yo, k8, ssk, M, k3
+R12: k3, M, ssp2tog tbl, p7, yo, YO tw Rp, p1, M, [YO tw LP, yo, p7, ICDD(WS), p7, yo, YO tw Rp, p1, M] 19x, YO tw Lp, yo, p7, p2tog, M, k3
+R13: k3, M, k2tog, k6, yo, YO tw L, k1, M, [k2, YO tw R, yo, k6, ICDD, k6, yo, YO tw L, k1, M] 19x, k2, YO tw R, yo, k6, ssk, M, k3
+R14: k3, M, ssp2tog tbl, p5, yo, YO tw Rp, p3, M, [p2, YO tw Lp, yo, p5, ICDD(WS), p5, yo, YO tw Rp, p3, M] 19x, p2, YO tw Lp, yo, p5, p2tog, M, k3
+R15: k3, M, k2tog, k4, yo, YO tw L, k3, M, [k4, YO tw R, yo, k4, ICDD, k4, yo, YO tw L, k3, M] 19x, k4, YO tw R, yo, k4, ssk, M, k3
+R16: k3, M, ssp2tog tbl, p3, yo, YO tw Rp, p5, M, [p4, YO tw Lp, yo, p3, ICDD(WS), p3, yo, YO tw Rp, p5, M] 19x, p4, YO tw Lp, yo, p3, p2tog, M, k3
+R17: k3, M, k2tog, k2, yo, YO tw L, k5, M, [k6, YO tw R, yo, k2, ICDD, k2, yo, YO tw L, k5, M] 19x, k6, YO tw R, yo, k2, ssk, M, k3
+R18: k3, M, ssp2tog tbl, p1, yo, YO tw Rp, p7, M, [p6, YO tw Lp, yo, p1, ICDD(WS), p1, yo, YO tw Rp, p7, M] 19x, p6, YO tw Lp, yo, p1, p2tog, M, k3
+R19: k3, M, k2tog, yo, YO tw L, k7, M, [k8, YO tw R, yo, ICDD, yo, YO tw L, k7, M] 19x, k8, YO tw R, yo, ssk, M, k3
+R20: k3, M, sl wyib, YO tw Rp, p9, M, [p8, YO tw Lp, sl wyib, YO tw Rp, p9, M] 19x, p8, YO tw LP, sl wyib, M, k3
+R21–39 as R1–19 above
+
+Transitional Row (Decreases 40 sts to 367 sts)
+^R40: k3, M, sl wyib, YO tw Rp, p7, ICDD(WS), M, [p7, YO tw Lp, sl wyib, YO tw Rp, p7, ICDD(WS), M] 19x, p7, YO tw Lp, sl wyib, M, k3
+
+18 st x 18 R Scales (with Transitional Decrease to 16 st Scales on R67). = Chart 2 st№ RS 3/9/18/10/3::WS 3/10/18/9/3
+
+● Denotes Partial Repeat Division.
+
+^R41: k3, M, ktbl, yo, k7, M, [ICDD, k7, yo, ktbl, yo, k7, M] 19x, ICDD, k7, yo, ktbl, M, k3 (367 sts)
+^R42: k3, M, p1, YO tw Lp, yo, p6, ICDD(WS), M, [p6, yo, YO tw Rp, p1, YO tw Lp, yo, p6, ICDD(WS), M] 19x, p6, yo, YO tw Rp, p1, M, k3
+^R43: k3, M, k2, YO tw R, yo, k5, M, [ICDD, k5, yo, YO tw L, k3, YO tw R, yo, k5, M] 19x, ICDD, k5, yo, YO tw L, k2, M, k3
+^R44: k3, M, p3, YO tw Lp, yo, p4, ICDD(WS), M, [p4, yo, YO tw Rp, p5, YO tw Lp, yo, p4, ICDD(WS), M] 19x, p4, yo, YO tw Rp, p3, M, k3
+^R45: k3, M, k4, YO tw R, yo, k3, M, [ICDD, k3, yo, YO tw L, k7, YO tw R, yo, k3, M] 19x, ICDD, k3, yo, YO tw L, k4, M, k3
+^R46: k3, M, p5, YO tw Lp, yo, p2, ICDD(WS), M, [p2, yo, YO tw Rp, p9, YO tw Lp, yo, p2, ICDD(WS), M] 19x, p2, yo, YO tw Rp, p5, M, k3
+^R47: k3. M, k6, YO tw R, yo, k1, M, [ICDD, k1, yo, YO tw L, k11, YO tw R, yo, k1, M] 19x, ICDD, k1, yo, YO tw L, k6, M, k3
+^R48: k3, M, p7, YO tw Lp, yo, ICDD(WS), M, [yo, YO tw Rp, p13, YO tw Lp, yo, ICDD(WS), M] 19x, yo, YO tw Rp, p7, M, k3
+●
+R49: k3, M, k8, YO tw R, M, [sl wyif, YO tw L, k15, YO tw R, M] 19x, sl wyif, YO tw L, k8, M, k3
+R50: k3, M, ssp2tog tbl, p7, yo, ptbl, M, [yo, p7, ICDD(WS), p7, yo, ptbl, M] 19x, yo, p7, p2tog, M, k3
+R51: k3, M, k2tog, k6, yo, YO tw L, M, [k1, YO tw R, yo, k6, ICDD, k6, yo, YO tw L, M] 19x, k1, YO tw R, yo, k6, ssk, M, k3
+R52: k3, M, ssp2tog tbl, p5, yo, YO tw Rp, p2, M, [p1, YO tw Lp, yo, p5, ICDD(WS), p5, yo, YO tw Rp, p2, M] 19x, p1, YO tw Lp, yo, p5, p2tog, M, k3
+R53: k3, M, k2tog, k4, yo, YO tw L, k2, M, [k3, YO tw R, yo, k4, ICDD, k4, yo, YO tw L, k2, M] 19x, k3, YO tw R, yo, k4, ssk, M, k3
+R54: k3, M, ssp2tog tbl, p3, yo, YO tw Rp, p4, M, [p3, YO tw Lp, yo, p3, ICDD(WS), p3, yo, YO tw Rp, p4, M] 19x, p3, YO tw Lp, yo, p3, p2tog, M, k3
+R55: k3, M, k2tog, k2, yo, YO tw L, k4, M, [k5, YO tw R, yo, k2, ICDD, k2, yo, YO tw L, k4, M] 19x, k5, YO tw R, yo, k2, ssk, M, k3
+R56: k3, M, ssp2tog tbl, p1, yo, YO tw Rp, p6, M, [p5, Yo tw Lp, yo, p1, ICDD(WS), p1, yo, YO tw Rp, p6, M] 19x, p5, YO tw Lp, yo, p1, p2tog, M, k3
+R57: k3, M, k2tog, yo, YO tw L, k6, M, [k7, YO tw R, yo, ICDD, yo, YO tw L, k6, M] 19x, k7, YO tw R, yo, ssk, M, k3
+R58: k3, M, sl wyib, YO tw Rp, p8, M, [p7, YO tw Lp, sl wyib, YO tw Rp, p8, M] 19x, p7, YO tw Lp, sl wyib, M, k3
+R59–66 as R41–48 above.
+
+Transitional Row (Decreases 40 sts to 327 sts)
+R67: k3, M, k2tog, k6, YO tw R, M, [sl wyif, YO tw L, k6, ICDD, k6, YO tw R, M] 19x, sl wyif, YO tw L, k6, ssk, M, k3
+
+16 st x 16 R Scales (with Transitional Decrease to 14 st Scales on R91). = Chart 3 st№ RS 3/8/16/9/3::WS 3/9/16/8/3
+
+R68: k3, M, p2tog tbl, p6, yo, ptbl, M, [yo, p6, ICDD(WS), p6, yo, ptbl, M] 19x, yo, p6, p2tog, M, k3 (327 sts)
+R69: k3, M, k2tog, k5, yo, YO tw L, M, [k1, YO tw R, yo, k5, ICDD, k5, yo, YO tw L, M] 19x, k1, YO tw R, yo, k5, ssk, M, k3
+R70: k3, M, ssp2tog tbl, p4, yo, YO tw Rp, p2, M, [p1, YO tw Lp, yo, p4, ICDD(WS), p4, yo, YO tw Rp, p2, M] 19x, p1, YO tw Lp, yo, p4, p2tog, M, k3
+R71: k3, M, k2tog, k3, yo, YO tw L, k2, M, [k3, YO tw R, yo, k3, ICDD, k3, yo, YO tw L, k2, M,] 19x, k3, YO tw R, yo, k3, ssk, M, k3
+R72: k3, M, ssp2tog tbl, p2, yo, YO tw Rp, p4, M, [p3, YO tw Lp, yo, p2, ICDD(WS), p2, yo, YO tw Rp, p4, M] 19x, p3, YO tw Lp, yo, p2, p2tog, M, k3
+R73: k3, M, k2tog, k1, yo, YO tw L, k4, M, [k5, YO tw R, yo, k1, ICDD, k1, yo, YO tw L, k4, M] 19x, k5, YO tw R, yo, k1, ssk, M, k3
+R74: k3, M, ssp2tog tbl, yo, YO tw Rp, p6, M, [p5, YO tw Lp, yo, ICDD(WS), yo, YO tw Rp, p6, M] 19x, p5, YO tw Lp, yo, p2tog, M, k3
+●
+R75: k3, M, sl wyif, YO tw L, k6, M, [k7, YO tw R, sl wyif, YO tw L, k6, M] 19x, k7, YO tw R, sl wyif, M, k3
+^R76: k3, M, ptbl, yo, p6, ICDD(WS), M, [p6, yo, ptbl, yo, p6, ICDD(WS), M] 19x, p6, yo, ptbl, M, k3
+^R77: k3, M, k1, YO tw R, yo, k5, M, [ICDD, k5, yo, YO tw L, k1, YO tw R, yo, k5, M] 19x, ICDD, k5, yo, YO tw L, k1, M, k3
+^R78: k3, M, p2, YO tw Lp, yo, p4, ICDD(WS), M, [p4, yo, YO tw RP, p3, YO tw Lp, yo, p4, ICDD(WS), M] 19x, p4, yo, YO tw Rp, p2, M, k3
+^R79: k3, M, k3, YO tw R, yo, k3, M, [ICDD, k3, yo, YO tw L, k5, YO tw R, yo, k3, M] 19x, ICDD, k3, yo, YO tw L, k3, M, k3
+^R80: k3, M, p4, YO tw Lp, yo, p2, ICDD(WS), M, [p2, yo, YO tw Rp, p7, YO tw Lp, yo, p2, ICDD(WS), M] 19x, p2, yo, YO tw Rp, p4, M, k3
+^R81: k3, M, k5, YO tw R, yo, k1, M, [ICDD, k1, yo, YO tw L, k9, YO tw R, yo, k1, M] 19x, ICDD, k1, yo, YO tw L, k5, M, k3
+^R82: k3, M, p6, YO tw Lp, yo, ICDD(WS), M, [yo, YO tw Rp, p11,YO tw Lp1, yo, ICDD(WS), M] 19x, yo, YO tw Rp, p6, M, k3
+R83: k3, M, k7, YO tw R, M, [sl wyif, YO tw L, k13, YO tw R, M] 19x, sl wyif, YO tw L, k7, M, k3
+R84–90 as R68 –74 above.
+
+Transitional Row (Decreases 40 sts to 287 sts)
+^R91: k3, M, sl wyif, YO tw L, k5, M, [ICDD, k5, YO tw R, sl wyif, YO tw L, k5, M] 19x, ICDD, k5, YO tw R, sl wyif, M, k3
+
+14 st x 14 R Scales (with Transitional Decrease to 12 st Scales on R112). = Chart 4 st№ RS 3/7/14/8/3::WS 3/8/14/7/3
+
+^R92: k3, M, ptbl, yo, p5, ICDD(WS), M, [p5, yo, ptbl, yo, p5, ICDD(WS), M] 19x, p5, yo, ptbl, M, k3
+^R93: k3, M, k1, YO tw R, yo, k4, M, [ICDD, k4, yo, YO tw L, k1, YO tw R, yo, k4, M] 19x, ICDD, k4, yo, YO tw L, k1, M, k3
+^R94: k3, M, p2, YO tw Lp, yo, p3, ICDD(WS), M, [p3, yo, YO tw Rp, p3, YO tw Lp, yo, p3, ICDD(WS), M] 19x, p3, yo, YO tw Rp, p2, M, k3
+^R95: k3, M, k3, YO tw R, yo, k2, M, [ICDD, k2, yo, YO tw L, k5, YO tw R, yo, k2, M] 19x, ICDD, k2, yo, YO tw L, k3, M, k3
+^R96: k3, p4, YO tw Lp, yo, p1, ICDD(WS), M, [p1, yo, YO tw Rp, p7, YO tw Lp, yo, p1, ICDD(WS), M] 19x, p1, yo, YO tw Rp, p4, M, k3
+^R97: k3, M, k5, YO tw R, yo, M, [ICDD, yo, YO tw L, k9, YO tw R, yo, M] 19x, ICDD, yo, YO tw L, k5, M, k3
+●
+R98: k3, M, p6, YO tw Lp, sl wyib, M, [YO tw Rp, p11, YO tw Lp, sl wyib, M] 19x, YO tw Rp, p6, k3
+R99: k3, M, k2tog, k5, yo, M, [ktbl, yo, k5, ICDD, k5, yo, M] 19x, ktbl, yo, k5, ssk, M, k3
+R100: k3, M, ssp2tog tbl, p4, yo, YO tw Rp, M, [p1, YO tw Lp, yo, p4, ICDD(WS), p4, yo, YO tw Rp, M] 19x, p1, YO tw Lp, yo, p4, p2tog, M, k3
+R101: k3, M, k2tog, k3, yo, YO tw L, k1, M, [k2, YO tw R, yo, k3, ICDD, k3, yo, YO tw L, k1, M] 19x, k2, YO tw R, yo, k3, ssk, M, k3
+R102: k3, M, ssp2tog tbl, p2, yo, YO tw Rp, p3, M, [p2, YO tw Lp, yo, p2, ICDD(WS), p2, yo, YO tw Rp, p3, M] 19x, p2, YO tw Lp, yo, p2, p2tog, M, k3
+R103: k3, M, k2tog, k1, yo, YO tw L, k3, M, [k4, YO tw R, yo, k1, ICDD, k1, yo, YO tw L, k3, M] 19x, k4, YO tw R, yo, k1, ssk, M, k3
+R104: k3, M, ssp2tog tbl, yo, YO tw Rp, p5, M, [p4, YO tw Lp, yo, ICDD(WS), yo, YO tw Rp, p5, M] 19x, p4, YO tw Lp, yo, p2tog, M, k3
+R105: k3, M, sl wyif, YO tw L, k5, M, [k6, YO tw R, sl wyif, YO tw L, k5, M] 19x, k6, YO tw R, sl wyif, M, k3
+R106–111 as R92 –97 above.
+
+Transitional Row (Decreases 40 sts to 247 sts)
+R112: k3, M, ssp2tog tbl, p4, YO tw Lp, sl wyib, M, [YO tw Rp, p4, ICDD(WS), p4, YO tw Lp, sl wyib, M] 19x, YO tw Rp, p4, p2tog, M, k3 
+
+12 st x 12 R Scales (with Transitional Decrease to 10 st Scales on R130). = Chart 5 st№ RS 3/6/12/7/3::WS 3/7/12/6/3
+
+R113: k3, M, k2tog, k4, yo, M, [ktbl, yo, k4, ICDD, k4, yo, M] 19x, ktbl, yo, k4, ssk, M, k3
+R114: k3, M, ssp2tog tbl, p3, yo, YO tw Rp, p1, M, [YO tw Lp, yo, p3, ICDD(WS), p3, yo, YO tw Rp, p1, M] 19x, YO tw Lp, yo, p3, p2tog, M, k3
+R115: k3, M, k2tog, k2, yo, YO tw L, k1, M, [k2, YO tw R, yo, k2, ICDD, k2, yo, YO tw L, k1, M] 19x, k2, YO tw R, yo, k2, ssk, M, k3
+R116: k3, M, ssp2tog tbl, p1, yo, YO tw Rp, p3, M, [p2, YO tw Lp, yo, p1, ICDD(WS), p1, yo, YO tw Rp, p3, M] 19x, p2, YO tw Lp, yo, p1, p2tog, M, k3
+R117: k3, M, k2tog, yo, YO tw L, k3, M, [k4, YO tw R, yo, ICDD, yo, YO tw L, k3, M] 19x, k4, YO tw R, yo, ssk, M, k3
+●
+R118: k3, M, sl wyib, YO tw Rp, p5, M, [p4, YO tw Lp, sl wyib, YO tw Rp, p5, M] 19x, p4, YO tw Lp, sl wyib, M, k3
+^R119: k3, M, ktbl, yo, k4, M, [ICDD, k4, yo, ktbl, yo, k4, M] 19x, ICDD, k4, yo, ktbl, M, k3
+^R120: k3, M, p1, YO tw Lp, yo, p3, ICDD(WS), M, [p3, yo, YO tw Rp, p1, YO tw Lp, yo, p3, ICDD(WS), M] 19x, p3, yo, YO tw Rp, p1, M, k3
+^R121: k3, M, k2, YO tw R, yo, k2, M, [ICDD, k2, yo, YO tw L, k3, YO tw R, yo, k2, M] 19x, ICDD, k2, yo, YO tw L, k2, M, k3
+^R122: k3, M, p3, YO tw Lp, yo, p1, ICDD(WS), M, [p1, yo, YO tw Rp, p5, YO tw Lp, yo, p1, ICDD(WS), M] 19x, p1, yo, YO tw Rp, p3, M, k3
+^R123: k3, M, k4, YO tw R, yo, M, [ICDD, yo, YO tw L, k7, YO tw R, yo, M] 19x, ICDD, yo, YO tw L, k4, M, k3
+R124: k3, M, p5, YO tw Lp, sl wyib, M, [YO tw Rp, p9, YO tw Lp, sl wyib, M] 19x, YO tw Rp, p5, M, k3
+R125–129 as R113 –117 above.
+
+Transitional Row (Decreases 40 sts to 227 sts)
+^R130: k3, M, sl wyib, YO tw Rp, p3, ICDD(WS), M, [p3, YO tw Lp, sl wyib, YO tw Rp, p3, ICDD(WS), M] 19x, p3, YO tw Lp, sl wyib, M, k3
+
+10 st x 10 R Scales (with Transitional Decrease to 8 st Scales on R145). = Chart 6 st№ RS 3/5/10/6/3::WS 3/6/10/5/3
+
+^R131: k3, M, ktbl, yo, k3, M, [ICDD, k3, yo, ktbl, yo, k3, M] 19x, ICDD, k3, yo, ktbl, M, k3
+^R132: k3, M, p1, YO tw Lp, yo, p2, ICDD(WS), M, [p2, yo, YO tw Rp, p1, YO tw Lp, yo, p2, ICDD(WS), M] 19x, p2, yo, YO tw Rp, p1, M, k3
+^R133: k3, M, k2, YO tw R, yo, k1, M, [ICDD, k1, yo, YO tw L, k3, YO tw R, yo, k1, M] 19x, ICDD, k1, yo, YO tw L, k2, M, k3
+^R134: k3, M, p3, YO tw Lp, yo, ICDD(WS), M, [yo, YO tw Rp, p5, YO tw Lp, yo, ICDD(WS), M] 19x, yo, YO tw Rp, p3, M, k3
+●
+R135: k3, M, k4, YO tw R, M, [sl wyif, YO tw L, k7, YO tw R, M] 19x, sl wyif, YO tw L, k4, M, k3
+R136: k3, M, ssp2tog tbl, p3, yo, ptbl, M, [yo, p3, ICDD(WS), p3, yo, ptbl, M] 19x, yo, p3, p2tog, M, k3
+R137: k3, M, k2tog, k2, yo, YO tw L, M, [k1, YO tw R, yo, k2, ICDD, k2, yo, YO tw L, M] 19x, k1, YO tw R, yo, k2, ssk, M, k3
+R138: k3, M, ssp2tog tbl, p1, yo, YO tw Rp, p2, M, [p1, YO tw Lp, yo, p1, ICDD(WS), p1, yo, YO tw Pp, p2, M] 19x, p1, YO tw Lp, yo, p1, p2tog, M, k3
+R139: k3, M, k2tog, yo, YO tw L, k2, M, [k3, YO tw R, yo, ICDD, yo, YO tw L, k2, M] 19x, k3, YO tw R, yo, ssk, M, k3
+R140: k3, M, sl wyib, YO tw Rp, p4, M, [p3, YO tw Lp, sl wyib, YO tw Rp, p4, M] 19x, p3, YO tw Lp, sl wyib, M, k3
+R141–144 as R131 –134 above.
+
+Transitional Row (Decreases 40 sts to 187 sts)
+R145: k3, M, k2tog, k2, YO tw R, M, [sl wyif, YO tw L, k2, ICDD, k2, YO tw R, M] 19x, sl wyif, YO tw L, k2, ssk, M, k3
+
+8 st x 8 R Scales (with Transitional Decrease to 6 st Scales on R157). = Chart 7 st№ RS 3/4/8/5/3::WS 3/5/8/4/3
+
+R146: k3, M, ssp2tog tbl, p2, yo, ptbl, M, [yo, p2, ICDD(WS), p2, yo, ptbl, M] 19x, yo, p2, p2tog, M, k3
+R147: k3, M, k2tog, k1, yo, YO tw L, M, [k1, YO tw R, yo, k1, ICDD, k1, yo, YO tw L, M] 19x, k1, YO tw R, yo, k1, ssk, M, k3
+R148: k3, M, ssp2tog tbl, yo, YO tw Rp, p2, M, [p1, YO tw Lp, yo, ICDD(WS), yo, YO tw Rp, p2, M] 19x, p1, YO tw Lp, yo, p2tog, M, k3
+●
+R149: k3, M, sl wyif, YO tw L, k2, M, [k3, YO tw R, sl wyif, YO tw L, k2, M] 19x, k3, YO tw R, sl wyif, M, k3
+^R150: k3, M, ptbl, yo, p2, ICDD(WS), M, [p2, yo, ptbl, yo, p2, ICDD(WS), M] 19x, p2, yo, ptbl, M, k3
+^R151: k3, M, k1, YO tw R, yo, k1, M, [ICDD, k1, yo, YO tw L, k1, YO tw R, yo, k1, M] 19x, ICDD, k1, yo, YO tw L, k1, M, k3
+^R152: k3, M, p2, YO tw Lp, yo, ICDD(WS), M, [yo, YO tw Rp, p3, YO tw Lp, yo, ICDD(WS), M] 19x, yo, YO tw Rp, p2, M, k3
+R153: k3, M, k3, YO tw R, M, [sl wyif, YO tw L, k5, YO tw R, M] 19x, sl wyif, YO tw L, k3, M, k3
+R153–156 as R146 –148 above.
+
+Transitional Row (Decreases 40 sts to 147 sts)
+^R157: k3, M, sl wyif, YO tw L, k1, M, [ICDD, k1, YO tw R, sl wyif, YO tw L, k1, M] 19x, ICDD, k1, YO tw R, sl wyif, M, k3
+
+6 st x 6 R Scales (with Transitional Decrease to 6 st Scales on R166). = Chart 8 st№ RS 3/3/6/4/3::WS 3/4/6/3/3
+
+^R158: k3, M, ptbl, yo, p1, ICDD(WS), M, [p1, yo, ptbl, yo, p1, ICDD(WS), M] 19x, p1, yo, ptbl, M, k3
+^R159: k3, M, k1, YO tw R, yo, M, [ICDD, yo, YO tw L, k1, YO tw R, yo, M] 19x, ICDD, yo, YO tw L, k1, M, k3
+●
+R160: k3, M, p2, YO tw Lp, sl wyib, M, [YO tw Rp, p3, YO tw Lp, sl wyib, M] 19x, YO tw Rp, p2, M, k3
+R161: k3,M, k2tog, k1, yo, M, [ktbl, yo, k1, ICDD, k1, yo, M] 19x, ktbl, yo, k1, ssk, M, k3
+R162: k3, M, ssp2tog tbl, yo, YO tw Rp, p1, M, [YO tw Lp, yo, ICDD(WS), yo, YO tw Rp, p1, M] 19x, YO tw Lp, yo, p2tog, M, k3
+R163: k3, M, sl wyif, YO tw L, k1, M, [k2, YO tw R, sl wyif, YO tw L, k1, M] 19x, k2, YO tw R, sl wyif, M, k3
+R164–165 as R158 –159 above.
+
+Transitional Row (Decreases 40 sts to 107 sts)
+R166: k3, M, ssp2tog tbl, YO tw Lp, sl wyib, M, [YO tw Rp, ICDD(WS), YO tw Lp, sl wyib, M] 19x, YO tw Rp, p2tog, M, k3 
+
+4 st x 4 R Scales. Chart 9 st№ RS 3/2/4/3/3::WS 3/3/4/2/3
+
+R167: k3, M, k2tog, yo, M, [ktbl, yo, ICDD, yo, M] 19x, ktbl, yo, ssk, M, k3
+R168: k3, M, sl wyib, YO tw Rp, p1, M, [YO tw Lp, sl wyib, YO tw Rp, p1, M] 19x, YO tw Lp, sl wyib, M, k3
+^R169: k3, M, ktbl, yo, M, [ICDD, yo, ktbl, yo, m] 19x, ICDD, yo, ktbl, M, k3
+R170: k3, M, p1, YO tw Lp, sl wyib, M, [YO tw Rp, p1, YO tw Lp, sl wyib, M] 19x, YO tw Rp, p1, M, k3
+Work R167-170 once more (as sample), or to desired height.
+Work R171 & 172 = As R167 & 168 once.
+
+R173: k3, remove M, ktbl, k1, M, [k2, ktbl, k1, M] 19x, k2, ktbl, remove M, k3
+Jump to Finishing in Main Instructions on page 3.
